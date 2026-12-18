@@ -18,6 +18,12 @@
 [![Google Scholar](https://img.shields.io/badge/-Scholar-blueviolet?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=ko&user=C04T12QAAAAJ&view_op=list_works)
 
 </div>
+### Highlights
+- 🏅 Selected for **OpenAI Codex for Open Source** (Dec 2026)
+- 🗣️ [wav2vec2-large-xlsr-korean](https://huggingface.co/kresnik/wav2vec2-large-xlsr-korean): Korean ASR model with **51M+ downloads** on Hugging Face
+- 🔧 Open source: **17 merged PRs** in [OpenClaw](https://github.com/openclaw/openclaw), **4** in [FunASR](https://github.com/modelscope/FunASR), plus [k2-fsa/sherpa](https://github.com/k2-fsa/sherpa), [Kaldi](https://github.com/kaldi-asr/kaldi), [ESPnet](https://github.com/espnet/espnet), and [docling](https://github.com/docling-project/docling)
+- 💜 Support my open-source work: [GitHub Sponsors](https://github.com/sponsors/indra622)
+
 <!--
 | <img align="center" src="https://github-readme-stats.vercel.app/api?username=indra622&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Kyome22's github stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=indra622&layout=compact&theme=buefy&hide_border=true" /> |
 | ----- | ----- |
