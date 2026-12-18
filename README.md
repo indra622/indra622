@@ -2,7 +2,7 @@
 
   
   
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Findra622&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+![Profile views](https://komarev.com/ghpvc/?username=indra622&color=79C83D&label=hits)
 
 </div>
 
@@ -18,6 +18,7 @@
 [![Google Scholar](https://img.shields.io/badge/-Scholar-blueviolet?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=ko&user=C04T12QAAAAJ&view_op=list_works)
 
 </div>
+
 ### Highlights
 - 🏅 Selected for **OpenAI Codex for Open Source** (Dec 2026)
 - 🗣️ [wav2vec2-large-xlsr-korean](https://huggingface.co/kresnik/wav2vec2-large-xlsr-korean): Korean ASR model with **51M+ downloads** on Hugging Face
