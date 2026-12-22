@@ -22,8 +22,13 @@
 ### Highlights
 - 🏅 Selected for **OpenAI Codex for Open Source** (Dec 2026)
 - 🗣️ [wav2vec2-large-xlsr-korean](https://huggingface.co/kresnik/wav2vec2-large-xlsr-korean): Korean ASR model with **51M+ downloads** on Hugging Face
-- 🔧 Open source: **17 merged PRs** in [OpenClaw](https://github.com/openclaw/openclaw), **4** in [FunASR](https://github.com/modelscope/FunASR), plus [k2-fsa/sherpa](https://github.com/k2-fsa/sherpa), [Kaldi](https://github.com/kaldi-asr/kaldi), [ESPnet](https://github.com/espnet/espnet), and [docling](https://github.com/docling-project/docling)
 - 💜 Support my open-source work: [GitHub Sponsors](https://github.com/sponsors/indra622)
+
+### Open Source Contributions
+- **AI agents**: [OpenClaw](https://github.com/openclaw/openclaw)
+- **Speech recognition**: [FunASR](https://github.com/modelscope/FunASR), [Fun-ASR](https://github.com/QwenAudio/Fun-ASR), [SenseVoice](https://github.com/QwenAudio/SenseVoice), [WeNet](https://github.com/wenet-e2e/wenet), [ESPnet](https://github.com/espnet/espnet), [Kaldi](https://github.com/kaldi-asr/kaldi), [k2](https://github.com/k2-fsa/k2), [sherpa](https://github.com/k2-fsa/sherpa)
+- **Speech synthesis & text normalization**: [Coqui TTS](https://github.com/idiap/coqui-ai-TTS), [WeTextProcessing](https://github.com/wenet-e2e/WeTextProcessing)
+- **Document processing**: [Docling](https://github.com/docling-project/docling)
 
 <!--
 | <img align="center" src="https://github-readme-stats.vercel.app/api?username=indra622&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Kyome22's github stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=indra622&layout=compact&theme=buefy&hide_border=true" /> |
